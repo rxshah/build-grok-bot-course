@@ -1,0 +1,20 @@
+{
+  "name": "build-grok-bot-course",
+  "displayName": "Build Grok Bot course",
+  "version": "1.0.0",
+  "description": "Builds a leveled Grok Bot course from the official guides.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/build-grok-bot-course",
+  "repository": "https://github.com/rxshah/build-grok-bot-course",
+  "license": "MIT",
+  "keywords": [
+    "build-grok-bot-course",
+    "grok-bot",
+    "build",
+    "course"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
